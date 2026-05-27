@@ -1,0 +1,2 @@
+# yougyokusyun.github.io
+self
